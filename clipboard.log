@@ -1,2 +1,0 @@
-Important: if you stop the program with Ctrl+C, the entire process is killed immediately, so the sort -u line will not run.
-system("sort -u clipboard.log -o clipboard.log");
